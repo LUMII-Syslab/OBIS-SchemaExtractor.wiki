@@ -24,6 +24,6 @@ The Extractor extracts the schema from a SPARQL Endpoint by means of (possibly l
 ## Example Execution
 
 We provide a resulting [Schema file](https://github.com/user-attachments/files/28957819/NobelPrizes.json), a 
-[Configuration file](https://github.com/user-attachments/files/28957845/NobelPrizes-config.yml) and the [Execution log](https://github.com/user-attachments/files/28958258/NobelPrizes-extractor.log) for extracting the schema from Nobel Prizes SPARQL API endpoint (overall schema extraction time is below 3 minutes).
+[Configuration file](https://github.com/user-attachments/files/28957845/NobelPrizes-config.yml) and the [Execution log](https://github.com/user-attachments/files/28958258/NobelPrizes-extractor.log) for extracting the schema from [Nobel Prizes SPARQL API endpoint](https://data.nobelprize.org/store/sparql) (overall schema extraction time is below 3 minutes).
 
 Further possible use of the schema is to upload it into [Data Shape Server](https://github.com/LUMII-Syslab/data-shape-server) that can be set up either independently, or as a part of [ViziQuer Tools](https://github.com/LUMII-Syslab/viziquer-tools) container system. The schema upload is done by [DSS Schema import utility](https://github.com/LUMII-Syslab/data-shape-server/tree/main/import-generic).

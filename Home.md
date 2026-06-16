@@ -64,8 +64,7 @@ Parameter Name | Datatype / Enum | Description
 validateClassesList | Boolean | Validate the class list using simple and statistics queries (default = true)
 validatePropertiesList | Boolean | Validate the property list using simple and statistics queries (default = true)
 includeDistinctSubjectsAndObjects | no, propertyLevel, yes | Calculate distinct subjects and objects either not at all, at property level only, or also in source/target class context (default = propertyLevel)
-computeBlankNodeStatistics | no, targetsOnly, full | Calculate blank node statistics. `targetsOnly` checks blank-node objects for property triples only; `full` also checks blank-node subjects for properties, as well as blank node class instances (default = no)
-addIntersectionClasses | yes, no | Add calculated intersection classes to the output schema (default = yes)
+computeBlankNodeStatistics | no, targetsOnly, full | Calculate blank node statistics. `targetsOnly` checks blank-node objects for property triples only; `full` also checks blank-node subjects for properties, as well as blank node class instances (default = full)
 exactCountCalculations | yes, no | Controls whether exact/DISTINCT count queries are used. Using DISTINCT in queries may give finer results, if the same triples are provided by the endpoint more that once (e.g., from several named graphs). Using DISTINCT may lead to dramatic performance and quality decrease for larger endpoints, therefore it is not recommended (consider obtaining distinct instances/triples in simpler settings instead) (default = no)
 calculateDistinctTriples | Boolean | Calculate distinct class instances/property triples separately when exact count calculations are not enabled (default = true)
 principalClassificationProperties | List<String> | Main classification properties defining class structure. If omitted in config, defaults to full `rdf:type` URI: `http://www.w3.org/1999/02/22-rdf-syntax-ns#type`

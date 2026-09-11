@@ -9,13 +9,14 @@ For running OBIS Schema Extractor locally:
 2. copy [build/schema-extractor-exec.jar](https://github.com/LUMII-Syslab/OBIS-SchemaExtractor/blob/master/build/schema-extractor-exec.jar), together with the entire build folder contents, to any folder
 3. run executable JAR file java -jar schema-extractor-exec.jar
 4. navigate to http://server:port/swagger-ui.html (default URL - http://localhost:8080/swagger-ui.html)
-5. configure the parameters, as described on the browser page, or use create the configuration file (a sample configuration file is available in the build folder)
+5. configure the parameters, as described on the browser page, or create and use a configuration file (a sample configuration file is available in the build folder)
 6. download the created schema from the user interface, or collect it from the file system, next to the server .jar file.
 
 ## OBIS in DSS and ViziQuer eco-system
 
 <img width="720" height="242" alt="Schema_Flow" src="https://github.com/user-attachments/assets/e4bce425-6d76-47f7-b3b3-b951989aa146" />
 
+ 
 The extracted schema can be uploaded into [Data Shape Server](https://github.com/LUMII-Syslab/data-shape-server) that can be set up either independently, or as a part of [ViziQuer Tools](https://github.com/LUMII-Syslab/viziquer-tools) container system. The schema upload is done by [DSS Schema import utility](https://github.com/LUMII-Syslab/data-shape-server/tree/main/import-generic).
 
 ## Example Execution

@@ -17,6 +17,7 @@ For running OBIS Schema Extractor locally:
 <br>
 <img width="720" height="242" alt="Schema_Flow" src="https://github.com/user-attachments/assets/e4bce425-6d76-47f7-b3b3-b951989aa146" />
 <br><br>
+
 The extracted schemas can be uploaded into [Data Shape Server](https://github.com/LUMII-Syslab/data-shape-server) data store. DSS can be set up either independently, or as a part of [ViziQuer Tools](https://github.com/LUMII-Syslab/viziquer-tools) container system. 
 The schema upload is done by [DSS Schema import utility](https://github.com/LUMII-Syslab/data-shape-server/tree/main/import-generic).
 

@@ -1,4 +1,19 @@
-## Introduction
+
+## OBIS in DSS and ViziQuer eco-system
+OBIS Schema Extractor (v2) is a Java-based web application for data schema extraction from SPARQL endpoints.
+<br><br>
+<img width="720" height="242" alt="Schema_Flow" src="https://github.com/user-attachments/assets/e4bce425-6d76-47f7-b3b3-b951989aa146" />
+<br><br>
+
+### Related Tools
+
+The extracted schemas can be uploaded into [Data Shape Server](https://github.com/LUMII-Syslab/data-shape-server) data store. DSS can be set up either independently, or as a part of [ViziQuer Tools](https://github.com/LUMII-Syslab/viziquer-tools) container system. 
+
+The schema upload is done by [DSS Schema import utility](https://github.com/LUMII-Syslab/data-shape-server/tree/main/import-generic).
+
+[ViziQuer](https://github.com/LUMII-Syslab/viziquer), see also its [webpage](https://viziquer.lumii.lv), allows obtaining diagrammatic visualizations of the data schemas, as well as it supports schema-backed auto-completion of visual and textual SPARQL queries.
+
+## Running OBIS Schema Extractor
 
 OBIS Schema Extractor (v2) is a Java-based web application for data schema extraction from SPARQL endpoints.
 
@@ -12,16 +27,6 @@ For running OBIS Schema Extractor locally:
 5. configure the parameters, as described on the browser page, or create and use a configuration file (a sample configuration file is available in the build folder)
 6. download the created schema from the user interface, or collect it from the file system, next to the server .jar file.
 
-## OBIS in DSS and ViziQuer eco-system
-
-<br>
-<img width="720" height="242" alt="Schema_Flow" src="https://github.com/user-attachments/assets/e4bce425-6d76-47f7-b3b3-b951989aa146" />
-<br><br>
-
-The extracted schemas can be uploaded into [Data Shape Server](https://github.com/LUMII-Syslab/data-shape-server) data store. DSS can be set up either independently, or as a part of [ViziQuer Tools](https://github.com/LUMII-Syslab/viziquer-tools) container system. 
-The schema upload is done by [DSS Schema import utility](https://github.com/LUMII-Syslab/data-shape-server/tree/main/import-generic).
-
-[ViziQuer](https://github.com/LUMII-Syslab/viziquer), see also its [webpage](https://viziquer.lumii.lv), allows obtaining diagrammatic visualizations of the data schemas, as well as it supports schema-backed auto-completion of visual and textual SPARQL queries.
 
 ## Example Execution
 

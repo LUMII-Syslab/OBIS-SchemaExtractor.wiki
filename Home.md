@@ -7,9 +7,9 @@ OBIS Schema Extractor (v2) is a Java-based web application for data schema extra
 
 ### Demonstration
 
-Schema Extraction and Usage demo video
+[OBIS Extractor: Create a Schema for Your Knowledge Graph](https://viziquer.lumii.lv/demo/obis-extractor-plus/obis-extractor-plus.pdf). Demo Flyer at Semantics 2026 conference.
 
-Demo Flyer
+[Demo video: OBIS Extractor: Create a Schema for Your Knowledge Graph](https://viziquer.lumii.lv/demo/obis-extractor-plus/obis-extractor-plus.mp4). Demo Video at Semantics 2026 conference.
 
 ### Related Tools
 

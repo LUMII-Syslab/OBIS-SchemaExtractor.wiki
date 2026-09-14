@@ -1,9 +1,15 @@
 
-## OBIS in DSS and ViziQuer eco-system
-OBIS Schema Extractor (v2) is a Java-based web application for data schema extraction from SPARQL endpoints.
+## OBIS Schema Extractor in DSS and ViziQuer eco-system
+OBIS Schema Extractor (v2) is a Java-based web application for data schema extraction from SPARQL endpoints (cf. [Running OBIS Schema Extractor](#running-obis-schema-extractor) ).
 <br><br>
 <img width="720" height="242" alt="Schema_Flow" src="https://github.com/user-attachments/assets/e4bce425-6d76-47f7-b3b3-b951989aa146" />
 <br><br>
+
+### Demonstration
+
+Schema Extraction and Usage demo video
+
+Demo Flyer
 
 ### Related Tools
 
@@ -12,6 +18,12 @@ The extracted schemas can be uploaded into [Data Shape Server](https://github.co
 The schema upload is done by [DSS Schema import utility](https://github.com/LUMII-Syslab/data-shape-server/tree/main/import-generic).
 
 [ViziQuer](https://github.com/LUMII-Syslab/viziquer), see also its [webpage](https://viziquer.lumii.lv), allows obtaining diagrammatic visualizations of the data schemas, as well as it supports schema-backed auto-completion of visual and textual SPARQL queries.
+
+### Extracted Schema Libraries and Collections
+
+- [DSS Playground](https://dss.semtech.lv/) (use DSS API access; the DSS store used by [ViziQuer Playground](https://viziquer.app/) )
+- [Visual Projects Library](https://viziquer.lumii.lv/library/visual-projects/) ; consider visual diagram, or start an empty project in ViziQuer, then upload .JSON file from this collection
+- [LOD 24 Data Schemas](https://github.com/LUMII-Syslab/viziquer-tools-lod24) ;  visual diagrams and saved data schemas for 24 important LOD data endpoints (look at diagrams, load the schemas into your ViziQuer tool instance, or start the entire collection as a Docker container (visual diagrams can be created on your own)).
 
 ## Running OBIS Schema Extractor
 

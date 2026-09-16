@@ -11,6 +11,10 @@ OBIS Schema Extractor (v2) is a Java-based web application for data schema extra
 
 [Demo video: OBIS Extractor: Create a Schema for Your Knowledge Graph](https://viziquer.lumii.lv/demo/obis-extractor-plus/obis-extractor-plus.mp4). Demo Video at Semantics 2026 conference. 22 minutes. Shows schema extraction (including parameters), schema import into Data Shape Server; outlines usage in ViziQuer.
 
+[Demo paper at Semantics 2026: OBIS Extractor: Create a Schema for Your Knowledge Graph](https://viziquer.lumii.lv/papers/2026_SemanticsDemo_OBIS_Extractor.pdf) (pdf, 6 pages).
+
+See also: [What is in Your Knowledge Graph?](https://viziquer.lumii.lv/projects/lzp_2024/index.html) - Related research and additional resources in the page for the supporting project by Latvian Council of Science.
+
 ### Related Tools
 
 The extracted schemas can be uploaded into [Data Shape Server](https://github.com/LUMII-Syslab/data-shape-server) data store. DSS can be set up either independently, or as a part of [ViziQuer Tools](https://github.com/LUMII-Syslab/viziquer-tools) container system. 
